@@ -85,6 +85,30 @@
       "blogDetail": "BlogApp post detail screen"
     },
     "items": {
+      "novaDesk": {
+        "title": "NovaDesk",
+        "category": "Full Stack / Multi-Tenant SaaS",
+        "shortDescription": "A support ticket platform that keeps each company's data and permissions within its own tenant boundary. The React and TypeScript client connects to an ASP.NET Core modular monolith API organized into Identity, Tenancy, and Tickets modules.",
+        "features": [
+          "Tenant data isolation with role and ticket ownership checks",
+          "Ticket creation, agent assignment, and status transitions",
+          "Tags, filterable audit history, and staff-only internal notes",
+          "JWT authentication, refresh token rotation, and revocable sessions"
+        ],
+        "architecture": "React and TanStack Query client; ASP.NET Core modular monolith API; EF Core and PostgreSQL. Global query filters and composite foreign keys enforce tenant boundaries, while a version field provides optimistic concurrency control."
+      },
+      "universityCourseRegistration": {
+        "title": "University Course Registration & Quota Management System",
+        "category": "Backend / Web",
+        "shortDescription": "An ASP.NET Core Minimal API for managing course registration within academic rules and capacity limits. Application services are separated from EF Core data access; a basic HTML/CSS/JavaScript interface provides catalog browsing and session management.",
+        "features": [
+          "Prerequisite, term credit limit, and schedule conflict checks",
+          "Enrollment submission, approval, rejection, and course withdrawal",
+          "Atomic capacity control with SQL transactions and row locking",
+          "Eligible waitlist placement after course withdrawal or rejection"
+        ],
+        "architecture": "A single ASP.NET Core application with separate endpoints, application services, and EF Core/SQL Server data access. Academic rules use the Specification pattern; capacity and waitlist operations share a transaction. ASP.NET Core Identity handles authentication and access management."
+      },
       "careerPilotAi": {
         "title": "CareerPilot AI",
         "category": "Full Stack / Artificial Intelligence",

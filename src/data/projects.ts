@@ -14,6 +14,28 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    id: "novaDesk",
+    titleKey: "projects.items.novaDesk.title",
+    categoryKey: "projects.items.novaDesk.category",
+    shortDescriptionKey: "projects.items.novaDesk.shortDescription",
+    image: "/novadesk-cover.svg",
+    technologies: ["React", "TypeScript", "ASP.NET Core", "Entity Framework Core", "PostgreSQL", "TanStack Query"],
+    featuresKey: "projects.items.novaDesk.features",
+    architectureKey: "projects.items.novaDesk.architecture",
+    githubUrl: "https://github.com/rabiaakdas/novadesk",
+  },
+  {
+    id: "universityCourseRegistration",
+    titleKey: "projects.items.universityCourseRegistration.title",
+    categoryKey: "projects.items.universityCourseRegistration.category",
+    shortDescriptionKey: "projects.items.universityCourseRegistration.shortDescription",
+    image: "/university-course-registration-cover.svg",
+    technologies: ["C#", "ASP.NET Core Minimal API", "Entity Framework Core", "SQL Server", "ASP.NET Core Identity", "JavaScript"],
+    featuresKey: "projects.items.universityCourseRegistration.features",
+    architectureKey: "projects.items.universityCourseRegistration.architecture",
+    githubUrl: "https://github.com/rabiaakdas/university-course-registration",
+  },
+  {
     id: "careerPilotAi",
     titleKey: "projects.items.careerPilotAi.title",
     categoryKey: "projects.items.careerPilotAi.category",

@@ -85,6 +85,30 @@
       "blogDetail": "BlogApp gönderi detay ekranı"
     },
     "items": {
+      "novaDesk": {
+        "title": "NovaDesk",
+        "category": "Full Stack / Çok Kiracılı SaaS",
+        "shortDescription": "Firmaların destek taleplerini kendi veri ve yetki sınırları içinde yönetmesini sağlayan bir platform. React ve TypeScript arayüzü, Identity, Tenancy ve Tickets modüllerinden oluşan ASP.NET Core modüler monolit API ile çalışır.",
+        "features": [
+          "Firma bazlı veri izolasyonu, rol ve talep sahipliği denetimi",
+          "Talep oluşturma, personel atama ve durum geçişleri",
+          "Etiketler, filtreli işlem geçmişi ve personele özel iç notlar",
+          "JWT, refresh token yenileme ve iptal edilebilir oturumlar"
+        ],
+        "architecture": "React ve TanStack Query istemcisi; ASP.NET Core modüler monolit API; EF Core ve PostgreSQL. Global sorgu filtreleri ve bileşik yabancı anahtarlarla tenant sınırları, sürüm alanıyla iyimser eşzamanlılık kontrolü uygulanır."
+      },
+      "universityCourseRegistration": {
+        "title": "University Course Registration & Quota Management System",
+        "category": "Backend / Web",
+        "shortDescription": "Ders kayıtlarını akademik kurallar ve kontenjan sınırları içinde yönetmek için geliştirilen ASP.NET Core Minimal API. Uygulama servisleri ve EF Core veri erişimi ayrıştırılmıştır; temel HTML/CSS/JavaScript arayüzü katalog ve oturum işlemlerini sunar.",
+        "features": [
+          "Ön koşul, dönemlik kredi limiti ve ders saati çakışması kontrolü",
+          "Kayıt gönderme, onaylama, reddetme ve ders bırakma akışları",
+          "SQL transaction ve satır kilidiyle atomik kontenjan kontrolü",
+          "Ders bırakma veya ret sonrası bekleme listesinden uygun aday yerleştirme"
+        ],
+        "architecture": "Tek ASP.NET Core uygulaması; endpoint, uygulama servisi ve EF Core/SQL Server veri erişimi ayrımı. Akademik kurallar Specification yaklaşımıyla değerlendirilir; kontenjan ve bekleme listesi işlemleri aynı transaction içinde koordine edilir. ASP.NET Core Identity kimlik ve erişim yönetimini sağlar."
+      },
       "careerPilotAi": {
         "title": "CareerPilot AI",
         "category": "Full Stack / Yapay Zekâ",
